@@ -1,0 +1,46 @@
+{
+  "MEANS": [
+    11526880.65484375,
+    0.645070781642855,
+    2.0308125,
+    37.71775,
+    664.1559375
+  ],
+  "STDS": [
+    65568426.96369116,
+    0.5301913947846489,
+    2.566293648404981,
+    9.580146655323185,
+    78.69627728486331
+  ],
+  "CATEGORIES": [
+    "Karyawan Swasta",
+    "PNS",
+    "Pengusaha",
+    "Tidak Bekerja",
+    "Wiraswasta"
+  ],
+  "COEF": [
+    -16.29570516789081,
+    0.13409386156314765,
+    0.7526754174810938,
+    0.6173427641965604,
+    0.08013682547295675,
+    -1.4870878565225525,
+    -0.77065389802496,
+    4.388988866248744,
+    0.9926082054409225
+  ],
+  "INTERCEPT": -1.9621160078836577,
+  "FEATURE_NAMES": [
+    "num__pendapatan_per_b",
+    "num__rasio_utang_pend",
+    "num__jumlah_tunggakan",
+    "num__usia",
+    "num__skor_kredit_sebe",
+    "cat__jenis_pekerjaan_PNS",
+    "cat__jenis_pekerjaan_Pengusaha",
+    "cat__jenis_pekerjaan_Tidak Bekerja",
+    "cat__jenis_pekerjaan_Wiraswasta"
+  ]
+}
